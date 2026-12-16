@@ -2473,7 +2473,7 @@
           "Audiences"
         ],
         "summary": "Update audience",
-        "description": "Update an audience with the new rules specified by the request data. For the structure, operators and value types of a targetRule, see the TargetRule schema.",
+        "description": "Update an audience with the new rules specified by the request data.",
         "operationId": "updateAudience",
         "parameters": [
           {
@@ -2645,7 +2645,7 @@
           "Audiences"
         ],
         "summary": "Patch a specific audience by ID",
-        "description": "Partial update to the audience referenced by the specified ID. You can update individual fields like name, description, targetRule, etc. For the structure, operators and value types of a targetRule, see the TargetRule schema.",
+        "description": "Partial update to the audience referenced by the specified ID. You can update individual fields like name, description, targetRule, etc.",
         "operationId": "patchAudience",
         "parameters": [
           {
@@ -4007,7 +4007,7 @@
         ],
         "summary": "Get Auto-Target activity by ID",
         "description": "Fetch the current definition of an Auto-Target activity as referenced by the provided ID.",
-        "operationId": "getActivity",
+        "operationId": "getActivity_1",
         "parameters": [
           {
             "name": "id",
@@ -4073,6 +4073,11 @@
           "200": {
             "description": "OK",
             "content": {
+              "application/vnd.adobe.target.v2+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AutoTargetActivity"
+                }
+              },
               "application/vnd.adobe.target.v1+json": {
                 "schema": {
                   "$ref": "#/components/schemas/AutoTargetActivity"
@@ -4088,7 +4093,7 @@
         ],
         "summary": "Update Auto-Target activity",
         "description": "Update the Auto-Target activity definition with the contents as provided in the request. This can change the state and behaviour of an existing activity.",
-        "operationId": "updateActivity",
+        "operationId": "updateActivity_1",
         "parameters": [
           {
             "name": "id",
@@ -4102,6 +4107,11 @@
         ],
         "requestBody": {
           "content": {
+            "application/vnd.adobe.target.v2+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AutoTargetActivity"
+              }
+            },
             "application/vnd.adobe.target.v1+json": {
               "schema": {
                 "$ref": "#/components/schemas/AutoTargetActivity"
@@ -4164,6 +4174,11 @@
           "200": {
             "description": "OK",
             "content": {
+              "application/vnd.adobe.target.v2+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AutoTargetActivity"
+                }
+              },
               "application/vnd.adobe.target.v1+json": {
                 "schema": {
                   "$ref": "#/components/schemas/AutoTargetActivity"
@@ -4179,7 +4194,7 @@
         ],
         "summary": "Delete Auto-Target activity",
         "description": "Delete the Auto-Target activity referenced by the provided ID.",
-        "operationId": "deleteActivity",
+        "operationId": "deleteActivity_1",
         "parameters": [
           {
             "name": "id",
@@ -4245,6 +4260,11 @@
           "200": {
             "description": "OK",
             "content": {
+              "application/vnd.adobe.target.v2+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AutoTargetActivity"
+                }
+              },
               "application/vnd.adobe.target.v1+json": {
                 "schema": {
                   "$ref": "#/components/schemas/AutoTargetActivity"
@@ -4262,7 +4282,7 @@
         ],
         "summary": "Get Auto-Allocate activity by ID",
         "description": "Fetch the current definition of an Auto-Allocate activity as referenced by the provided ID.",
-        "operationId": "getActivity_1_1",
+        "operationId": "getActivity_2",
         "parameters": [
           {
             "name": "id",
@@ -4348,7 +4368,7 @@
         ],
         "summary": "Update Auto-Allocate activity",
         "description": "Update the Auto-Allocate activity definition with the contents as provided in the request. This can change the state and behaviour of an existing activity.",
-        "operationId": "updateActivity_1_1",
+        "operationId": "updateActivity_2",
         "parameters": [
           {
             "name": "id",
@@ -4449,7 +4469,7 @@
         ],
         "summary": "Delete Auto-Allocate activity",
         "description": "Delete the Auto-Allocate activity referenced by the provided ID.",
-        "operationId": "deleteActivity_1_1",
+        "operationId": "deleteActivity_2",
         "parameters": [
           {
             "name": "id",
@@ -4537,7 +4557,7 @@
         ],
         "summary": "Get AP activity by ID",
         "description": "Fetch the current definition of an Automated Personalization activity as referenced by the provided ID.",
-        "operationId": "getActivity_1",
+        "operationId": "getActivity_3",
         "parameters": [
           {
             "name": "id",
@@ -4603,6 +4623,11 @@
           "200": {
             "description": "OK",
             "content": {
+              "application/vnd.adobe.target.v3+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ABTActivity"
+                }
+              },
               "application/vnd.adobe.target.v2+json": {
                 "schema": {
                   "$ref": "#/components/schemas/ABTActivity"
@@ -4618,7 +4643,7 @@
         ],
         "summary": "Update AP activity",
         "description": "Update the Automated Personalization activity definition with the contents as provided in the request. This can change the state and behaviour of an existing activity.\u003cbr/\u003e\u003cb\u003eNote:\u003c/b\u003eCreating auto-target activities is currently not supported through the API.",
-        "operationId": "updateActivity_1",
+        "operationId": "updateActivity_3",
         "parameters": [
           {
             "name": "id",
@@ -4632,6 +4657,11 @@
         ],
         "requestBody": {
           "content": {
+            "application/vnd.adobe.target.v3+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ABTActivity"
+              }
+            },
             "application/vnd.adobe.target.v2+json": {
               "schema": {
                 "$ref": "#/components/schemas/ABTActivity"
@@ -4694,6 +4724,11 @@
           "200": {
             "description": "OK",
             "content": {
+              "application/vnd.adobe.target.v3+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ABTActivity"
+                }
+              },
               "application/vnd.adobe.target.v2+json": {
                 "schema": {
                   "$ref": "#/components/schemas/ABTActivity"
@@ -4709,7 +4744,7 @@
         ],
         "summary": "Delete AP activity",
         "description": "Delete the Automated Personalization activity referenced by the provided ID.",
-        "operationId": "deleteActivity_1",
+        "operationId": "deleteActivity_3",
         "parameters": [
           {
             "name": "id",
@@ -4775,6 +4810,11 @@
           "200": {
             "description": "OK",
             "content": {
+              "application/vnd.adobe.target.v3+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ABTActivity"
+                }
+              },
               "application/vnd.adobe.target.v2+json": {
                 "schema": {
                   "$ref": "#/components/schemas/ABTActivity"
@@ -4790,9 +4830,9 @@
         "tags": [
           "Activities"
         ],
-        "summary": "Get AB activity by ID",
-        "description": "Fetch the current definition of an A/B Test activity as referenced by the provided ID.",
-        "operationId": "getActivity_2_1",
+        "summary": "Get XT activity by ID",
+        "description": "Fetch the current definition of an Experience Targeting activity as referenced by the provided ID. The response does not include the page URL that a visual (VEC) activity opens on (authoredLocation), even though the Target UI shows it. Activities created through the API are saved without a page URL, including activities that contain selector (CSS) changes. If present, marketingCloudMetadata.editURL is a link back to the activity, not the VEC page URL.",
+        "operationId": "getActivity_4",
         "parameters": [
           {
             "name": "id",
@@ -4876,9 +4916,9 @@
         "tags": [
           "Activities"
         ],
-        "summary": "Update AB activity",
-        "description": "Update an A/B Test activity definition with the contents as provided in the request. This can change the state and behaviour of an existing activity.",
-        "operationId": "updateActivity_2_1",
+        "summary": "Update XT activity",
+        "description": "Update an Experience Targeting activity definition with the contents as provided in the request. This can change the state and behaviour of an existing activity. The page URL of a visual (VEC) activity (authoredLocation) is not part of the API and is not returned in the response. Activities created through the API are saved without a page URL, including activities that contain selector (CSS) changes. If present, marketingCloudMetadata.editURL is a link back to the activity, not the VEC page URL.",
+        "operationId": "updateActivity_4",
         "parameters": [
           {
             "name": "id",
@@ -4977,9 +5017,9 @@
         "tags": [
           "Activities"
         ],
-        "summary": "Delete AB activity",
-        "description": "Delete the A/B Test activity referenced by the provided ID.",
-        "operationId": "deleteActivity_2_1",
+        "summary": "Delete XT activity",
+        "description": "Delete the Experience Targeting activity referenced by the provided ID.",
+        "operationId": "deleteActivity_4",
         "parameters": [
           {
             "name": "id",
@@ -5066,8 +5106,8 @@
           "Activities"
         ],
         "summary": "Get XT activity by ID",
-        "description": "Fetch the current definition of an Experience Targeting activity as referenced by the provided ID.",
-        "operationId": "getActivity_2",
+        "description": "Fetch the current definition of an Experience Targeting activity as referenced by the provided ID. The response does not include the page URL that a visual (VEC) activity opens on (authoredLocation), even though the Target UI shows it. Activities created through the API are saved without a page URL, including activities that contain selector (CSS) changes. If present, marketingCloudMetadata.editURL is a link back to the activity, not the VEC page URL.",
+        "operationId": "getActivity",
         "parameters": [
           {
             "name": "id",
@@ -5147,8 +5187,8 @@
           "Activities"
         ],
         "summary": "Update XT activity",
-        "description": "Update an Experience Targeting activity definition with the contents as provided in the request. This can change the state and behaviour of an existing activity.",
-        "operationId": "updateActivity_2",
+        "description": "Update an Experience Targeting activity definition with the contents as provided in the request. This can change the state and behaviour of an existing activity. The page URL of a visual (VEC) activity (authoredLocation) is not part of the API and is not returned in the response. Activities created through the API are saved without a page URL, including activities that contain selector (CSS) changes. If present, marketingCloudMetadata.editURL is a link back to the activity, not the VEC page URL.",
+        "operationId": "updateActivity",
         "parameters": [
           {
             "name": "id",
@@ -5239,7 +5279,7 @@
         ],
         "summary": "Delete XT activity",
         "description": "Delete the Experience Targeting activity referenced by the provided ID.",
-        "operationId": "deleteActivity_2",
+        "operationId": "deleteActivity",
         "parameters": [
           {
             "name": "id",
@@ -6133,7 +6173,7 @@
         "operationId": "getAuthorizationToken",
         "parameters": [
           {
-            "name": "scope",
+            "name": "authorizationScope",
             "in": "query",
             "required": true,
             "schema": {
@@ -6217,7 +6257,7 @@
         "operationId": "requestAuthorizationToken",
         "parameters": [
           {
-            "name": "scope",
+            "name": "authorizationScope",
             "in": "query",
             "required": true,
             "schema": {
@@ -6370,7 +6410,7 @@
           "Audiences"
         ],
         "summary": "Create audience",
-        "description": "Create a new audience as specified by the contents of the request and return the newly-created audience definition. Each audience definition is composed of either target or audience rules. Target rules allow the API caller to define conjunctions (AND) or disjunctions (OR) between various targeting conditions. Audience rules allow the API caller to build conjunctions (AND) or disjunctions (OR) over pre-built audiences (referred by IDs) to create even more powerful definitions. The targetRule and audienceRule attributes cannot be mixed within the same audience definition. Note: Audiences created using the API can only be edited using the API. You cannot edit an API-created audience in the UI, although you can use it within activities. For the structure, operators and value types of a targetRule, see the TargetRule schema.",
+        "description": "Create a new audience as specified by the contents of the request and return the newly-created audience definition. Each audience definition is composed of either target or audience rules. Target rules allow the API caller to define conjunctions (OR) or disjunctions (AND) between various targeting conditions. Audience rules allow the API caller to build conjunctions (OR) or disjunctions (AND) over pre-built audiences (referred by IDs) to create even more powerful definitions. The targetRule and audienceRule attributes cannot be mixed within the same audience definition. Note: Audiences created using the API can only be edited using the API. You cannot edit an API-created audience in the UI, although you can use it within activities.",
         "operationId": "createAudience",
         "parameters": [],
         "requestBody": {
@@ -6454,10 +6494,15 @@
         ],
         "summary": "Create Auto-Target activity",
         "description": "Create a new Auto-Target activity based on the specified contents, and return the created activity.",
-        "operationId": "createActivity",
+        "operationId": "createActivity_1",
         "parameters": [],
         "requestBody": {
           "content": {
+            "application/vnd.adobe.target.v2+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AutoTargetActivity"
+              }
+            },
             "application/vnd.adobe.target.v1+json": {
               "schema": {
                 "$ref": "#/components/schemas/AutoTargetActivity"
@@ -6520,6 +6565,11 @@
           "201": {
             "description": "Created",
             "content": {
+              "application/vnd.adobe.target.v2+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AutoTargetActivity"
+                }
+              },
               "application/vnd.adobe.target.v1+json": {
                 "schema": {
                   "$ref": "#/components/schemas/AutoTargetActivity"
@@ -6537,7 +6587,7 @@
         ],
         "summary": "Create preview links for the Auto-Target activity",
         "description": "Get a set of preview links for the Auto-Target activity referenced by the provided ID. The \u003cb\u003eurl\u003c/b\u003e parameter indicates the URL on which the activity will be running. The \u003cb\u003ecurrentActivityOnly\u003c/b\u003e (defaults to true) indicates whether other activities running on the same URL should be ignored. The payload of the request also allows you to specify which segment ids should be evaluated to true by including these in the \u003cb\u003eaudienceIdsEvaluatedAsTrue\u003c/b\u003e list, so that the user doesn\u0027t necessarily have to qualify for these. At the same time you can specify which segments should always evaluate to false by including these in the \u003cb\u003eaudienceIdsEvaluatedAsFalse\u003c/b\u003e list.",
-        "operationId": "createAutoTargetActivityQAModeResponse",
+        "operationId": "createAutoTargetActivityQAModeResponse_1",
         "parameters": [
           {
             "name": "id",
@@ -6551,6 +6601,11 @@
         ],
         "requestBody": {
           "content": {
+            "application/vnd.adobe.target.v2+json": {
+              "schema": {
+                "$ref": "#/components/schemas/QAModeRequest"
+              }
+            },
             "application/vnd.adobe.target.v1+json": {
               "schema": {
                 "$ref": "#/components/schemas/QAModeRequest"
@@ -6613,6 +6668,11 @@
           "200": {
             "description": "OK",
             "content": {
+              "application/vnd.adobe.target.v2+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ABTQAModeResponseDTO"
+                }
+              },
               "application/vnd.adobe.target.v1+json": {
                 "schema": {
                   "$ref": "#/components/schemas/ABTQAModeResponseDTO"
@@ -6630,7 +6690,7 @@
         ],
         "summary": "Create Auto-Allocate activity",
         "description": "Create a new Auto-Allocate activity based on the specified contents, and return the created activity.",
-        "operationId": "createActivity_1_1",
+        "operationId": "createActivity_2",
         "parameters": [],
         "requestBody": {
           "content": {
@@ -6826,10 +6886,15 @@
         ],
         "summary": "Create AP activity",
         "description": "Create a new Automated Personalization activity based on the specified contents, and return the created activity.\u003cbr/\u003e\u003cb\u003eNote:\u003c/b\u003eCreating auto-target activities is currently not supported through the API.",
-        "operationId": "createActivity_1",
+        "operationId": "createActivity_3",
         "parameters": [],
         "requestBody": {
           "content": {
+            "application/vnd.adobe.target.v3+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ABTActivity"
+              }
+            },
             "application/vnd.adobe.target.v2+json": {
               "schema": {
                 "$ref": "#/components/schemas/ABTActivity"
@@ -6892,6 +6957,11 @@
           "201": {
             "description": "Created",
             "content": {
+              "application/vnd.adobe.target.v3+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ABTActivity"
+                }
+              },
               "application/vnd.adobe.target.v2+json": {
                 "schema": {
                   "$ref": "#/components/schemas/ABTActivity"
@@ -6909,7 +6979,7 @@
         ],
         "summary": "Create preview links for the AP activity",
         "description": "Get a set of preview links for the AP activity referenced by the provided ID. The \u003cb\u003eurl\u003c/b\u003e parameter indicates the URL on which the activity will be running. The \u003cb\u003ecurrentActivityOnly\u003c/b\u003e (defaults to true) indicates whether other activities running on the same URL should be ignored. The payload of the request also allows you to specify which segment ids should be evaluated to true by including these in the \u003cb\u003eaudienceIdsEvaluatedAsTrue\u003c/b\u003e list, so that the user doesn\u0027t necessarily have to qualify for these. At the same time you can specify which segments should always evaluate to false by including these in the \u003cb\u003eaudienceIdsEvaluatedAsFalse\u003c/b\u003e list.",
-        "operationId": "createABTActivityQAModeResponse",
+        "operationId": "createABTActivityQAModeResponse_1",
         "parameters": [
           {
             "name": "id",
@@ -6923,6 +6993,11 @@
         ],
         "requestBody": {
           "content": {
+            "application/vnd.adobe.target.v3+json": {
+              "schema": {
+                "$ref": "#/components/schemas/QAModeRequest"
+              }
+            },
             "application/vnd.adobe.target.v2+json": {
               "schema": {
                 "$ref": "#/components/schemas/QAModeRequest"
@@ -6985,6 +7060,11 @@
           "200": {
             "description": "OK",
             "content": {
+              "application/vnd.adobe.target.v3+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ABTQAModeResponseDTO"
+                }
+              },
               "application/vnd.adobe.target.v2+json": {
                 "schema": {
                   "$ref": "#/components/schemas/ABTQAModeResponseDTO"
@@ -7000,9 +7080,9 @@
         "tags": [
           "Activities"
         ],
-        "summary": "Create AB activity",
-        "description": "Create a new A/B Test activity based on the specified contents, and return the created activity.",
-        "operationId": "createActivity_2_1",
+        "summary": "Create XT activity",
+        "description": "Create a new Experience Targeting activity based on the specified contents, and return the created activity. The page URL of a visual (VEC) activity cannot be set through the API and is not returned in the response: a request that contains authoredLocation or experienceEditorType is rejected with HTTP 400 (Unrecognized property name). Activities created through the API are saved without a page URL, including activities that contain selector (CSS) changes. If present, marketingCloudMetadata.editURL is a link back to the activity, not the VEC page URL.",
+        "operationId": "createActivity_4",
         "parameters": [],
         "requestBody": {
           "content": {
@@ -7093,8 +7173,8 @@
         "tags": [
           "Activities"
         ],
-        "summary": "Create preview links for the AB activity",
-        "description": "Get a set of preview links for the A/B Test activity referenced by the provided ID. The \u003cb\u003eurl\u003c/b\u003e parameter indicates the URL on which the activity will be running. The \u003cb\u003ecurrentActivityOnly\u003c/b\u003e (defaults to true) indicates whether other activities running on the same URL should be ignored. The payload of the request also allows you to specify which segment ids should be evaluated to true by including these in the \u003cb\u003eaudienceIdsEvaluatedAsTrue\u003c/b\u003e list, so that the user doesn\u0027t necessarily have to qualify for these. At the same time you can specify which segments should always evaluate to false by including these in the \u003cb\u003eaudienceIdsEvaluatedAsFalse\u003c/b\u003e list.",
+        "summary": "Create preview links for the XT activity",
+        "description": "Get a set of preview links for the Experience Targeted activity referenced by the provided ID. The \u003cb\u003eurl\u003c/b\u003e parameter indicates the URL on which the activity will be running. The \u003cb\u003ecurrentActivityOnly\u003c/b\u003e (defaults to true) indicates whether other activities running on the same URL should be ignored. The payload of the request also allows you to specify which segment ids should be evaluated to true by including these in the \u003cb\u003eaudienceIdsEvaluatedAsTrue\u003c/b\u003e list, so that the user doesn\u0027t necessarily have to qualify for these. At the same time you can specify which segments should always evaluate to false by including these in the \u003cb\u003eaudienceIdsEvaluatedAsFalse\u003c/b\u003e list.",
         "operationId": "createABActivityQAModeResponse_2",
         "parameters": [
           {
@@ -7290,8 +7370,8 @@
           "Activities"
         ],
         "summary": "Create XT activity",
-        "description": "Create a new Experience Targeting activity based on the specified contents, and return the created activity.",
-        "operationId": "createActivity_2",
+        "description": "Create a new Experience Targeting activity based on the specified contents, and return the created activity. The page URL of a visual (VEC) activity (authoredLocation) is not part of the API and is not returned in the response. Activities created through the API are saved without a page URL, including activities that contain selector (CSS) changes. If present, marketingCloudMetadata.editURL is a link back to the activity, not the VEC page URL.",
+        "operationId": "createActivity",
         "parameters": [],
         "requestBody": {
           "content": {
@@ -9026,29 +9106,9 @@
           "Activities"
         ],
         "summary": "List activities",
-        "description": "Get a list of activities created in your Target account, with the ability to filter and sort by attributes, including filtering by one or more authors using the createdBy attribute. Only activities in the Default Workspace are returned unless a workspace is specified.",
+        "description": "Get a list of activities created in your Target account, with the ability to filter and sort by attributes, including filtering by one or more authors using the createdBy attribute.",
         "operationId": "getActivities",
         "parameters": [
-          {
-            "name": "Accept",
-            "in": "header",
-            "description": "Versioned media type. Use the Accept header, not Content-Type.",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "default": "application/vnd.adobe.target.v3+json"
-            }
-          },
-          {
-            "name": "workspace",
-            "in": "query",
-            "description": "Numeric ID of the workspace to return activities from.",
-            "required": false,
-            "schema": {
-              "type": "integer",
-              "format": "int64"
-            }
-          },
           {
             "name": "mbox",
             "in": "query",
@@ -9400,26 +9460,6 @@
         "operationId": "getReportById_2",
         "parameters": [
           {
-            "name": "metricLocalId",
-            "in": "query",
-            "required": false,
-            "description": "Local ID of the goal metric to report on. Defaults to the activity's main goal metric. Available IDs are listed in the `metrics` array of the `activity` object in the report response.",
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          },
-          {
-            "name": "reportingAudienceLocalId",
-            "in": "query",
-            "required": false,
-            "description": "Local ID of the reporting segment to report on. Defaults to All Visitors. Available IDs are listed in the `reportingAudiences` array of the `activity` object in the report response.",
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          },
-          {
             "name": "id",
             "in": "path",
             "required": true,
@@ -9503,26 +9543,6 @@
         "operationId": "getReportById_3",
         "parameters": [
           {
-            "name": "metricLocalId",
-            "in": "query",
-            "required": false,
-            "description": "Local ID of the goal metric to report on. Defaults to the activity's main goal metric. Available IDs are listed in the `metrics` array of the `activity` object in the report response.",
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          },
-          {
-            "name": "reportingAudienceLocalId",
-            "in": "query",
-            "required": false,
-            "description": "Local ID of the reporting segment to report on. Defaults to All Visitors. Available IDs are listed in the `reportingAudiences` array of the `activity` object in the report response.",
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          },
-          {
             "name": "id",
             "in": "path",
             "required": true,
@@ -9601,8 +9621,8 @@
         "tags": [
           "Reports"
         ],
-        "summary": "Get AB orders report",
-        "description": "Retrieve orders report data for the AB activity referenced by the provided ID.",
+        "summary": "Get XT orders report",
+        "description": "Retrieve orders report data for the Experience Targeting activity referenced by the provided ID.",
         "operationId": "getReportById_4",
         "parameters": [
           {
@@ -10591,6 +10611,9 @@
           },
           "analytics": {
             "$ref": "#/components/schemas/Analytics"
+          },
+          "cjaMetrics": {
+            "$ref": "#/components/schemas/CjaMetric"
           }
         }
       },
@@ -10683,6 +10706,9 @@
           "analytics": {
             "$ref": "#/components/schemas/Analytics"
           },
+          "cjaReporting": {
+            "$ref": "#/components/schemas/CjaReporting"
+          },
           "workspace": {
             "$ref": "#/components/schemas/workspace"
           },
@@ -10727,6 +10753,22 @@
             "items": {
               "$ref": "#/components/schemas/LocationOptionExperienceDTO"
             }
+          }
+        }
+      },
+      "CjaMetric": {
+        "type": "object",
+        "properties": {
+          "cjaMetricId": {
+            "type": "string"
+          }
+        }
+      },
+      "CjaReporting": {
+        "type": "object",
+        "properties": {
+          "dataViewId": {
+            "type": "string"
           }
         }
       },
@@ -11283,22 +11325,6 @@
           }
         }
       },
-      "CjaMetric": {
-        "type": "object",
-        "properties": {
-          "cjaMetricId": {
-            "type": "string"
-          }
-        }
-      },
-      "CjaReporting": {
-        "type": "object",
-        "properties": {
-          "dataViewId": {
-            "type": "string"
-          }
-        }
-      },
       "Conditions": {
         "type": "object",
         "properties": {
@@ -11572,6 +11598,9 @@
           },
           "analytics": {
             "$ref": "#/components/schemas/Analytics"
+          },
+          "cjaReporting": {
+            "$ref": "#/components/schemas/CjaReporting"
           },
           "workspace": {
             "$ref": "#/components/schemas/workspace"
